@@ -10,10 +10,11 @@ body:
       description: Choose the program you want to report a problem with.
       options:
         - Foldrift
-        - ShadeKit
         - Traxels
-        - SoundTailor
+        - AudioTailor
+        - ShadeKit
         - GrabMark
+        - PageReady
         - Other program
     validations:
       required: true
