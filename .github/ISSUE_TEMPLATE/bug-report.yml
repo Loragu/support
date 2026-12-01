@@ -1,57 +1,36 @@
-name: Bug report
-description: Something isn't working as expected
+name: Reporte de fallo
+description: Cuéntanos qué falló en uno de los programas LORAGU
+title: "[Fallo] "
 labels: ["bug"]
 body:
-  - type: markdown
-    attributes:
-      value: |
-        Thanks for taking the time to report a problem!
-        Reports are welcome in **English, Spanish or Portuguese**.
-        For questions or ideas, please use [Discussions](https://github.com/Loragu/support/discussions) instead.
   - type: dropdown
-    id: program
+    id: programa
     attributes:
-      label: Program
-      description: Which program has the problem?
+      label: ¿En qué programa pasó?
+      description: Elige el programa en el que quieres hacer el reporte.
       options:
         - Foldrift
+        - ShadeKit
         - Traxels
         - SoundTailor
-        - ShadeKit
         - GrabMark
-        - PageReady
-    validations:
-      required: true
-  - type: input
-    id: version
-    attributes:
-      label: Program version
-      description: You can find it in Help → About.
-      placeholder: e.g. 1.2.0
-    validations:
-      required: true
-  - type: input
-    id: windows
-    attributes:
-      label: Windows version
-      placeholder: e.g. Windows 11 24H2
-  - type: textarea
-    id: what-happened
-    attributes:
-      label: What happened?
-      description: Describe the problem and what you expected to happen instead.
+        - Otro programa
     validations:
       required: true
   - type: textarea
-    id: steps
+    id: que_paso
     attributes:
-      label: Steps to reproduce
-      placeholder: |
-        1. Open...
-        2. Click...
-        3. See the error
+      label: ¿Qué pasó?
+      description: Cuéntalo con tus palabras, qué esperabas y qué ocurrió en lugar de eso.
+    validations:
+      required: true
   - type: textarea
-    id: attachments
+    id: pasos
     attributes:
-      label: Screenshots or error log (optional)
-      description: Drag and drop images or files here.
+      label: ¿Cómo se puede repetir?
+      description: Los pasos que hiciste antes del fallo.
+  - type: textarea
+    id: reporte
+    attributes:
+      label: Archivo de reporte
+      description: Arrastra aquí el archivo de reporte que guardó el programa, o pega la información que copiaste.
