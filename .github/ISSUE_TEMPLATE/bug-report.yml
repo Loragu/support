@@ -1,36 +1,36 @@
-name: Reporte de fallo
-description: Cuéntanos qué falló en uno de los programas LORAGU
-title: "[Fallo] "
+name: Bug report
+description: Tell us what went wrong in one of the LORAGU programs
+title: "[Bug] "
 labels: ["bug"]
 body:
   - type: dropdown
     id: programa
     attributes:
-      label: ¿En qué programa pasó?
-      description: Elige el programa en el que quieres hacer el reporte.
+      label: Which program is this about?
+      description: Choose the program you want to report a problem with.
       options:
         - Foldrift
         - ShadeKit
         - Traxels
         - SoundTailor
         - GrabMark
-        - Otro programa
+        - Other program
     validations:
       required: true
   - type: textarea
     id: que_paso
     attributes:
-      label: ¿Qué pasó?
-      description: Cuéntalo con tus palabras, qué esperabas y qué ocurrió en lugar de eso.
+      label: What happened?
+      description: Tell us in your own words what you expected and what happened instead.
     validations:
       required: true
   - type: textarea
     id: pasos
     attributes:
-      label: ¿Cómo se puede repetir?
-      description: Los pasos que hiciste antes del fallo.
+      label: How can we reproduce it?
+      description: The steps you took before the problem appeared.
   - type: textarea
     id: reporte
     attributes:
-      label: Archivo de reporte
-      description: Arrastra aquí el archivo de reporte que guardó el programa, o pega la información que copiaste.
+      label: Report file
+      description: Drag the report file saved by the program here, or paste the information you copied.
